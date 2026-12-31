@@ -24,7 +24,7 @@
 
 | 작업 보고서 | 주요 내용 |
 | --- | --- |
-| [RAID 1 및 RAID 5 장애 복구](정태훈_Linux_시스템_운영_및_작업보고서/정태훈_Linux_RAID_장애복구_실습보고서.pdf) | 장애 디스크 교체 후 RAID 1 재동기화(1~3쪽)와 RAID 5 리빌드(4~6쪽) 확인 |
+| [RAID 1 및 RAID 5 장애 복구](정태훈_Linux_시스템_운영_및_작업보고서/정태훈_Linux_RAID_장애복구_실습보고서.pdf) | 장애 디스크 교체 후 RAID 1 재동기화(1–3쪽)와 RAID 5 리빌드(4–6쪽) 확인 |
 | [WAS 설치를 위한 스토리지 구성](정태훈_Linux_시스템_운영_및_작업보고서/정태훈_Linux_WAS_스토리지_구성_작업보고서.pdf) | LVM 볼륨 구성, XFS 파일 시스템 생성과 마운트, 원복 절차 |
 | [RPM 패키지 배포](정태훈_Linux_시스템_운영_및_작업보고서/정태훈_Linux_RPM_패키지_생성_및_배포.pdf) | 패키지 빌드와 서명, YUM 저장소 구성, 클라이언트 설치 확인 |
 
@@ -35,8 +35,3 @@
 | [Ansible로 사설망 서버 구성](정태훈_인프라_구축_자동화_실습/정태훈_Ansible_사설_인프라_구축_자동화.pdf) | 방화벽과 DNS, 웹, FTP, 메일 서버를 역할별로 구성하고 36개 항목 점검(5~7쪽) |
 | [Terraform으로 AWS 3계층 인프라 구축](정태훈_인프라_구축_자동화_실습/정태훈_AWS_Terraform_3Tier_인프라_구축.pdf) | VPC와 서브넷 구성, 로드 밸런서와 EC2 Auto Scaling 그룹, Aurora 연동 |
 | [ECS Fargate 배포 자동화](정태훈_인프라_구축_자동화_실습/정태훈_AWS_ECS_CICD_파이프라인_구축.pdf) | GitHub 변경 사항을 바탕으로 CodeBuild에서 이미지를 빌드하고 CodePipeline으로 배포 |
-
-## 스크립트
-
-- [Bash | NFS 서버 시작 스크립트](https://github.com/tjung03/docker-server-images/blob/main/nfs/entrypoint.sh) — [구현과 검증 기록](https://github.com/tjung03/docker-server-images/pull/10)
-- [Python | AWS 시험 기록 보존과 리소스 삭제 계획 생성](https://github.com/seokpan/seokpan-hybrid-infra/blob/main/tools/cloud-prestart/b_local_final_closeout.py) — [변경 내역](https://github.com/seokpan/seokpan-hybrid-infra/pull/109)
